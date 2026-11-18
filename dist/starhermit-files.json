@@ -174,8 +174,8 @@
       "sha256": "f91681c7c4538d18c87ee7c7c9469a5ab4c1ba3fecb40655ad556e39c48f56d3"
     },
     "index.html": {
-      "size": 2200,
-      "sha256": "ddf9cbaa1d0c97d0e2b6633a26d35f91e81a3b9f7e19a71f49721a357e95a038"
+      "size": 2042,
+      "sha256": "a69beb8a1b16342bba04032a1858caf1b6d031c9b520fce24a8e037001a100f9"
     },
     "src/afterword.js": {
       "size": 8619,
@@ -227,7 +227,7 @@
     },
     "starhermit.txt": {
       "size": 1220,
-      "sha256": "9d06b3ca9bc50681244b4d4e4f5c7dfee35296562f10938793a391f1b92857a2"
+      "sha256": "35a13ac99c3f65ca0a4b7005fb0539bfb9c39a17464f30ec72bae58d7f6742d5"
     }
   }
 }
