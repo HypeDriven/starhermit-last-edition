@@ -1,0 +1,7 @@
+# file | event id | description | context
+../assets/jump.wav | jump | Light paper-and-ink movement cue | The baby jumps
+../assets/cry.wav | cry | Resonant vocal cue | Resonant cry ability
+../assets/hurt.wav | hurt | Low ink impact | Damage, boss slams and shield impacts
+../assets/mote.wav | mote | Small bright ink tick | Ink and interactive notes collected
+../assets/letter.wav | letter | Rewarding paper chime | Letters, memories, proofs and chapters completed
+../assets/music.wav | music | Newspaper-world music bed | Gameplay music loop

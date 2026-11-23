@@ -1,3 +1,4 @@
+import { showCursor } from "./cursor.js";
 import { localizedDrawOptions as __l10nDrawOptions } from "./l10n/font.js";
 import { withLanguageRender as __l10nRender } from "./l10n/menu.js";
 // localization-runtime:attached
@@ -45,7 +46,7 @@ function controls(){input.setTouchControls(mode==='play'?[
   {kind:'button',action:'interact',label:touchLabel('USE'),anchor:'bottom-right',offset:[56,31],radius:25}
 ]:null);}
 strings.onChange(controls);
-function setMode(m:Mode){mode=m;controls();input.setCursor('default');}
+function setMode(m:Mode){mode=m;controls();showCursor();}
 function start(resume=false){
   heroMotion=createMotion();
   g=resume&&saved?restore(snapshot(saved))!:createGame();camera=Math.max(0,g.x-W*.3);cut=1;particles=[];toast=CHAPTERS[g.chapter]!.intro;toastTime=6;
@@ -87,6 +88,7 @@ function openWorkshop(){back=mode;shopMessage='';shopPage=0;setMode('workshop');
 function purchase(id:string){const result=buyUpgrade(g,id);shopMessage=result==='bought'?'A new note for this edition.':result==='poor'?'Keep exploring to gather more ink.':'That note is already written.';if(result==='bought'){sfx('letter',.3,1.2);save();}}
 
 onStart(async()=>{
+  showCursor();
   setFixedRate(60);
   await loadArt();
   await Promise.all(['jump','cry','hurt','mote','letter','music'].map(async n=>{clips[n]=await loadClip('assets/'+n+'.wav');}));
@@ -771,7 +773,7 @@ onRender(__l10nRender(alpha=>{
   image(grain,0,0,W,H,.22);
   const p=input.pointer();let hover=false;
   if(p)hover=hits.some(h=>p.x/S>=h.x&&p.x/S<=h.x+h.w&&p.y/S>=h.y&&p.y/S<=h.y+h.h);
-  input.setCursor(hover?'pointer':'default');
+  if(hover)input.setCursor('pointer');else showCursor();
 }));
 
 // localization-runtime:menu
