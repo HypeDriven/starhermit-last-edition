@@ -43,7 +43,7 @@
     "cover.jpg": {"sha256": "8514289ed76b5672419c47a25499645929a846fa4090f17c392c7e204c40b93b", "size": 385983},
     "description.md": {"sha256": "c190c7cb7b8ce86975491b554461e484398e804c05eb84ac3db3869246455968", "size": 855},
     "favicon.svg": {"sha256": "f91681c7c4538d18c87ee7c7c9469a5ab4c1ba3fecb40655ad556e39c48f56d3", "size": 398},
-    "index.html": {"sha256": "956089db5398fdfd1131609d6f509bb2edbffbf21b68bc36506d67fd7ed30914", "size": 1783},
+    "index.html": {"sha256": "595b0df3371fe833b587de0870fb29d808a4a83b16fa669057432a0cd80c70b6", "size": 1783},
     "sfx/manifest.txt": {"sha256": "0b266162dd93c3efb12817774a21b7b2601958635157051d4e2b3d7793942261", "size": 542},
     "src/afterword.js": {"sha256": "80e356bdca14bdbdc76496828affcf63a6c80ca200cc1a1e1deade72cd2bea34", "size": 8619},
     "src/animation.js": {"sha256": "f38287083cfe4d43ff11f41f37bf40816f72e130cae7bf752c940affa85ea50c", "size": 2625},
@@ -58,7 +58,7 @@
     "src/main.ts": {"sha256": "610a3788ced53e13b30f6324262528bf16466b5e6bfb577eda46c56e82b63361", "size": 62763},
     "src/margins.js": {"sha256": "2e51df5e41f528a824a60483ddf62df86157ef5dcbfea4ffba40c7863c4b6c43", "size": 5821},
     "src/model.js": {"sha256": "1e7bc3f942d388e54243f5e83eaacd9e8e3fef3701beb8956bd5be107908684f", "size": 16360},
-    "starhermit.txt": {"sha256": "fcd88face1a076040cc6047871edb5d2c9f35444d8ebbfcb13928ce741cf34d6", "size": 1243}
+    "starhermit.txt": {"sha256": "1f165d5e72b748824ac51e47ff16822696f771a577ca865f0781f873140d2404", "size": 1243}
   },
   "format": 1
 }
