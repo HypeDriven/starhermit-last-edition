@@ -51,19 +51,26 @@ function stringLocalesFor(tag: string): string[] {
   if (bits.length > 2) {
     add(bits.map((part, index) => index === 0 ? language : (/^[A-Za-z]{2}$/.test(part) ? part.toUpperCase() : part)).join("-"));
   }
+  if (language === "en" && region && region !== "US" && region !== "CA") add("en-001");
   if (language === "en" && region && region !== "US") add("en-GB");
   if (language === "es" && region !== "ES") add("es-419");
   if (language === "es") add("es-ES");
   if (language === "fr") add("fr-FR");
   if (language === "fr" && region === "CA") add("fr-CA");
   if (language === "de") add("de-DE");
+  if (language === "pt" && region !== "BR") add("pt-PT");
   if (language === "pt") add("pt-BR");
   if (language === "it") add("it-IT");
   if (language === "nl") add("nl-NL");
   if (language === "ja") add("ja-JP");
-  if (language === "zh") add(region === "HK" || region === "TW" || region === "MO" ? "zh-HK" : "zh-SG");
+  if (language === "zh") {
+    const traditional = region === "HK" || region === "TW" || region === "MO";
+    add(traditional ? "zh-HK" : "zh-CN");
+    if (!traditional) add("zh-SG");
+  }
   if (language === "yue") add("yue-HK");
   if (language === "ru") add("ru-FI");
+  add(language);
   add("en-US");
   return out;
 }
